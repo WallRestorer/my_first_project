@@ -1,0 +1,113 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f2f5;
+    color: #222;
+    line-height: 1.5;
+    padding: 20px;
+}
+
+.container { max-width: 1000px; margin: 0 auto; }
+
+header {
+    background: #4a6cf7;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+header h1 { font-size: 22px; margin-bottom: 5px; }
+header p { font-size: 14px; opacity: 0.9; }
+
+.task-area {
+    background: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    border-left: 4px solid #4a6cf7;
+}
+
+.task-area h3 {
+    color: #4a6cf7;
+    margin-bottom: 15px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #eee;
+    font-size: 17px;
+}
+
+button {
+    background: #4a6cf7;
+    color: #fff;
+    border: none;
+    padding: 8px 16px;
+    margin: 4px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover { background: #3a55c9; }
+button:disabled { background: #bdc3c7; cursor: not-allowed; }
+
+.output {
+    background: #f8f9fa;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border-left: 3px solid #4a6cf7;
+    font-family: 'Courier New', monospace;
+    min-height: 20px;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    font-size: 14px;
+}
+
+.output.success { border-left-color: #27ae60; background: #d4edda; }
+.output.error { border-left-color: #e74c3c; background: #f8d7da; }
+.output.warning { border-left-color: #f39c12; background: #fff3cd; }
+
+.data-container {
+    max-height: 300px;
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 10px;
+    margin: 10px 0;
+    background: #fafafa;
+}
+
+.user-card, .post-card {
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 6px;
+    padding: 10px;
+    margin: 6px 0;
+}
+
+.user-card h4, .post-card h4 { color: #4a6cf7; margin-bottom: 4px; font-size: 15px; }
+.user-card p, .post-card p { color: #666; margin: 2px 0; font-size: 13px; }
+
+.test-result {
+    margin: 10px 0;
+    padding: 12px;
+    border-radius: 6px;
+    border-left: 4px solid #4a6cf7;
+    background: #fff;
+    font-size: 14px;
+}
+
+.test-success { border-left-color: #27ae60; background: #eafaf0; }
+.test-failure { border-left-color: #e74c3c; background: #fdeaec; }
+
+footer {
+    text-align: center;
+    padding: 12px;
+    background: #fff;
+    border-radius: 8px;
+    color: #777;
+    font-size: 14px;
+}
