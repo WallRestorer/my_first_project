@@ -1,0 +1,260 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f2f5;
+    color: #222;
+    line-height: 1.5;
+    padding: 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+header {
+    background: #4a6cf7;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 22px;
+}
+
+.task-area {
+    background: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.task-area h3 {
+    color: #4a6cf7;
+    margin-bottom: 15px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #eee;
+    font-size: 17px;
+}
+
+.target {
+    min-height: 50px;
+    border: 2px dashed #ccc;
+    padding: 15px;
+    border-radius: 6px;
+}
+
+.card {
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+}
+
+.card h4 {
+    color: #4a6cf7;
+    margin-bottom: 5px;
+}
+
+.target ol {
+    margin: 10px 0 0 20px;
+}
+
+.family-tree {
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 6px;
+}
+
+.parent {
+    background: #4a6cf7;
+    color: #fff;
+    padding: 15px;
+    border-radius: 6px;
+}
+
+.child {
+    background: #e8ecff;
+    padding: 8px 12px;
+    margin: 6px 0 6px 20px;
+    border-radius: 4px;
+}
+
+.special {
+    background: #ffd6d6;
+    font-weight: bold;
+}
+
+.style-demo {
+    padding: 15px;
+    margin: 10px 0;
+    border: 2px solid #999;
+    border-radius: 6px;
+    text-align: center;
+    transition: all 0.3s;
+}
+
+.active-style {
+    background: #7ed957;
+    color: #fff;
+    border-color: #7ed957;
+    transform: scale(1.05);
+}
+
+button {
+    background: #4a6cf7;
+    color: #fff;
+    border: none;
+    padding: 8px 16px;
+    margin: 4px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background: #3a55c9;
+}
+
+input {
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin: 4px;
+    width: 200px;
+    font-size: 14px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #4a6cf7;
+}
+
+#click-counter {
+    display: inline-block;
+    margin-left: 10px;
+    padding: 4px 12px;
+    background: #e8ecff;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#input-display {
+    margin-top: 10px;
+    padding: 8px 12px;
+    min-height: 20px;
+    background: #f0f2f5;
+    border-left: 3px solid #4a6cf7;
+    border-radius: 4px;
+    font-style: italic;
+}
+
+#dynamic-list {
+    list-style: none;
+    margin-top: 15px;
+}
+
+.list-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f0f2f5;
+    padding: 8px 12px;
+    margin: 6px 0;
+    border-radius: 6px;
+}
+
+.list-item button {
+    background: #e74c3c;
+    padding: 4px 10px;
+    font-size: 12px;
+}
+
+.list-item button:hover {
+    background: #c0392b;
+}
+
+form {
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 6px;
+    margin-top: 10px;
+}
+
+form div {
+    margin: 8px 0;
+}
+
+label {
+    display: inline-block;
+    width: 80px;
+    font-weight: bold;
+    color: #555;
+}
+
+#form-output {
+    margin-top: 15px;
+    min-height: 40px;
+}
+
+.success-message {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #a3d9a5;
+    padding: 12px;
+    border-radius: 6px;
+}
+
+.error-message {
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f1aeb5;
+    padding: 12px;
+    border-radius: 6px;
+}
+
+.error-message ul {
+    margin-left: 20px;
+}
+
+.test-result {
+    padding: 10px;
+    margin: 6px 0;
+    border-radius: 6px;
+    border-left: 4px solid #4a6cf7;
+    background: #fff;
+    font-size: 14px;
+}
+
+.test-success {
+    border-left-color: #28a745;
+    background: #eafaf0;
+}
+
+.test-failure {
+    border-left-color: #dc3545;
+    background: #fdeaec;
+}
+
+footer {
+    text-align: center;
+    margin-top: 20px;
+    padding: 12px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    color: #777;
+    font-size: 14px;
+}
