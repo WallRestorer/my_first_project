@@ -1,0 +1,125 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f2f5;
+    color: #222;
+    line-height: 1.5;
+    padding: 20px;
+}
+
+.container { max-width: 900px; margin: 0 auto; }
+
+header {
+    background: #4a6cf7;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.task-area {
+    background: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.task-area h3 {
+    color: #4a6cf7;
+    margin-bottom: 15px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #eee;
+    font-size: 17px;
+}
+
+.output {
+    margin: 10px 0;
+    padding: 10px;
+    background: #f0f2f5;
+    border-left: 3px solid #4a6cf7;
+    border-radius: 4px;
+    min-height: 20px;
+}
+
+.color-box {
+    padding: 20px;
+    margin: 10px 0;
+    background: #e8ecff;
+    border: 2px dashed #4a6cf7;
+    text-align: center;
+    border-radius: 6px;
+    transition: background 0.3s;
+    cursor: pointer;
+}
+
+input {
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin: 4px;
+    width: 250px;
+}
+
+input:focus { outline: none; border-color: #4a6cf7; }
+
+button {
+    background: #4a6cf7;
+    color: #fff;
+    border: none;
+    padding: 8px 16px;
+    margin: 4px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover { background: #3a55c9; }
+
+.item-list { margin: 10px 0; }
+
+.item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f0f2f5;
+    padding: 8px 12px;
+    margin: 4px 0;
+    border-radius: 6px;
+}
+
+.delete {
+    background: #e74c3c;
+    color: #fff;
+    padding: 2px 8px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.prevent-link {
+    display: inline-block;
+    color: #4a6cf7;
+    margin: 10px 0;
+    text-decoration: underline;
+}
+
+.prevent-form {
+    margin: 10px 0;
+    padding: 10px;
+    background: #f9f9f9;
+    border-radius: 6px;
+}
+
+.image-container { margin: 10px 0; }
+.image-container img { max-width: 100%; border-radius: 6px; }
+
+footer {
+    text-align: center;
+    padding: 12px;
+    background: #fff;
+    border-radius: 8px;
+    color: #777;
+    font-size: 14px;
+}
