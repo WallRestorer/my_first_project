@@ -1,0 +1,71 @@
+### Все книги
+GET http://localhost:3000/api/books
+
+### Фильтр: автор + жанр + пагинация
+GET http://localhost:3000/api/books?author=Иван&genre=Программирование&page=1&limit=10
+
+### Фильтр по году
+GET http://localhost:3000/api/books?year=1997
+
+### Книга по ID
+GET http://localhost:3000/api/books/1
+
+### Несуществующая книга
+GET http://localhost:3000/api/books/999
+
+### Создать книгу
+POST http://localhost:3000/api/books
+Content-Type: application/json
+
+{
+  "title": "Чистый код",
+  "author": "Роберт Мартин",
+  "year": 2008,
+  "isbn": "978-5-4461-0960-9",
+  "genre": "Программирование"
+}
+
+### Создать без обязательных полей (400)
+POST http://localhost:3000/api/books
+Content-Type: application/json
+
+{
+  "title": "Без автора"
+}
+
+### Создать с дублирующимся ISBN (409)
+POST http://localhost:3000/api/books
+Content-Type: application/json
+
+{
+  "title": "Дубль",
+  "author": "Кто-то",
+  "isbn": "123-456-789"
+}
+
+### PUT — полное обновление
+PUT http://localhost:3000/api/books/1
+Content-Type: application/json
+
+{
+  "title": "Обновлённое название",
+  "author": "Новый автор",
+  "year": 2024,
+  "isbn": "111-222-333",
+  "genre": "Роман",
+  "available": false
+}
+
+### PATCH — частичное обновление
+PATCH http://localhost:3000/api/books/1
+Content-Type: application/json
+
+{
+  "available": true
+}
+
+### DELETE — удалить книгу
+DELETE http://localhost:3000/api/books/3
+
+### 404 — несуществующий маршрут
+GET http://localhost:3000/api/unknown
