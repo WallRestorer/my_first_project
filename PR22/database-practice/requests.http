@@ -1,0 +1,70 @@
+### Все книги
+GET http://localhost:3000/api/books
+
+### Фильтр + пагинация
+GET http://localhost:3000/api/books?page=1&limit=5
+
+### Фильтр по автору
+GET http://localhost:3000/api/books?author_id=1
+
+### Фильтр по категории
+GET http://localhost:3000/api/books?category_id=1
+
+### Фильтр по году
+GET http://localhost:3000/api/books?year=1997
+
+### Книга по ID
+GET http://localhost:3000/api/books/1
+
+### Несуществующая книга
+GET http://localhost:3000/api/books/999
+
+### Создать книгу
+POST http://localhost:3000/api/books
+Content-Type: application/json
+
+{
+  "title": "Чистый код",
+  "author_id": 1,
+  "category_id": 1,
+  "isbn": "978-5-4461-0960-9",
+  "year": 2008
+}
+
+### Создать без title (400)
+POST http://localhost:3000/api/books
+Content-Type: application/json
+
+{
+  "author_id": 1
+}
+
+### Обновить книгу
+PUT http://localhost:3000/api/books/1
+Content-Type: application/json
+
+{
+  "title": "Обновлённое название",
+  "author_id": 2,
+  "category_id": 2,
+  "isbn": "111-222-333",
+  "year": 2024
+}
+
+### Удалить книгу
+DELETE http://localhost:3000/api/books/3
+
+### Все авторы
+GET http://localhost:3000/api/authors
+
+### Автор + его книги
+GET http://localhost:3000/api/authors/1/books
+
+### Создать автора
+POST http://localhost:3000/api/authors
+Content-Type: application/json
+
+{
+  "name": "Роберт Мартин",
+  "bio": "Автор книг о чистому коде"
+}
