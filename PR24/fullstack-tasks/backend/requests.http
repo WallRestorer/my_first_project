@@ -1,0 +1,43 @@
+### Все задачи
+GET http://localhost:4000/api/tasks
+
+### Одна задача
+GET http://localhost:4000/api/tasks/1
+
+### Создать
+POST http://localhost:4000/api/tasks
+Content-Type: application/json
+
+{
+  "title": "Новая задача",
+  "description": "Описание"
+}
+
+### Создать без title (400)
+POST http://localhost:4000/api/tasks
+Content-Type: application/json
+
+{
+  "description": "Без названия"
+}
+
+### Обновить полностью
+PUT http://localhost:4000/api/tasks/1
+Content-Type: application/json
+
+{
+  "title": "Обновлённая задача",
+  "description": "Новое описание",
+  "completed": true
+}
+
+### Обновить частично (отметить выполненной)
+PATCH http://localhost:4000/api/tasks/1
+Content-Type: application/json
+
+{
+  "completed": true
+}
+
+### Удалить
+DELETE http://localhost:4000/api/tasks/2
